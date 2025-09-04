@@ -30,7 +30,7 @@
     "@metamask/providers": "^14.0.2",
     "@mui/icons-material": "^5.14.18",
     "@mui/material": "^5.14.18",
-    "@sentry/browser": "^7.85.0",
+    "@sentry/browser": "^7.119.1",
     "@sentry/react": "^7.85.0",
     "@types/react-router": "^5.1.20",
     "@types/react-slick": "^0.23.12",
@@ -43,7 +43,7 @@
     "@web3auth/modal": "^8.6.2",
     "alchemy-sdk": "^3.2.0",
     "analytics": "^0.8.9",
-    "axios": "^1.6.2",
+    "axios": "^1.8.2",
     "bootstrap": "^5.3.3",
     "eslint-plugin-prettier": "^5.0.1",
     "eslint-plugin-react": "^7.33.2",
@@ -100,7 +100,7 @@
     "eslint-plugin-react-refresh": "^0.4.4",
     "eslint-plugin-simple-import-sort": "^10.0.0",
     "typescript": "^5.4.2",
-    "vite": "^5.3.3",
+    "vite": "^5.4.19",
     "vite-plugin-node-polyfills": "^0.21.0"
   }
 }
